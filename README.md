@@ -28,7 +28,8 @@ Welcome to the **Programming Learning Resources** repository! This repo contains
 - [GitHub Learning Lab](https://lab.github.com/)
 
 ## Additional Resources
-*Content will be added soon.*
+
+- [BotsTest](https://botstest.com/) - Follow the [first robot program roadmap](https://botstest.com/roadmaps/learn/first-robot-program/) to apply basic programming skills to robot behavior.
 
 ---
 
